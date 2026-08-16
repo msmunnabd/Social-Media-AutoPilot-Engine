@@ -1,0 +1,30 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Operating System Files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Temporary & Log files
+*.log
+*.tmp
+logs/
+pids/
+*.pid
+*.seed
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/

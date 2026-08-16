@@ -1,0 +1,352 @@
+[
+  {
+    "num": "01",
+    "name": "Google Drive API",
+    "status": "🟢 Connected",
+    "detail": "User: Md Munna Islam",
+    "authType": "oauth"
+  },
+  {
+    "num": "02",
+    "name": "Google Calendar API",
+    "status": "🟢 Connected",
+    "detail": "Calendars found: 0",
+    "authType": "oauth"
+  },
+  {
+    "num": "03",
+    "name": "Google Sheets API",
+    "status": "🟢 Connected",
+    "detail": "Spreadsheets found: 3",
+    "authType": "oauth"
+  },
+  {
+    "num": "04",
+    "name": "Google Docs API",
+    "status": "🟢 Connected",
+    "detail": "Documents found: 3",
+    "authType": "oauth"
+  },
+  {
+    "num": "05",
+    "name": "Google Forms API",
+    "status": "🟢 Connected",
+    "detail": "Forms found: 1",
+    "authType": "oauth"
+  },
+  {
+    "num": "06",
+    "name": "Gmail API",
+    "status": "🟢 Connected",
+    "detail": "Email: munnaislam22022@gmail.com, Total messages: 7851",
+    "authType": "oauth"
+  },
+  {
+    "num": "07",
+    "name": "BigQuery API",
+    "status": "🟢 Connected",
+    "detail": "Datasets: 0",
+    "authType": "service"
+  },
+  {
+    "num": "08",
+    "name": "Google Analytics Admin API",
+    "status": "🟢 Connected",
+    "detail": "GA Accounts found: 1 (MD Munna Islam)",
+    "authType": "oauth"
+  },
+  {
+    "num": "09",
+    "name": "Google Analytics Data API",
+    "status": "🟢 Connected",
+    "detail": "Client initialized (needs property ID for data)",
+    "authType": "service"
+  },
+  {
+    "num": "10",
+    "name": "Google Ads API",
+    "status": "🟢 Connected",
+    "detail": "SearchAds360 client initialized",
+    "authType": "service"
+  },
+  {
+    "num": "11",
+    "name": "Places API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Places API",
+    "authType": "service"
+  },
+  {
+    "num": "12",
+    "name": "Geocoding API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Geocoding API",
+    "authType": "service"
+  },
+  {
+    "num": "13",
+    "name": "Geolocation API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Geolocation API",
+    "authType": "service"
+  },
+  {
+    "num": "14",
+    "name": "Gmail Postmaster Tools API",
+    "status": "🟢 Connected",
+    "detail": "Client init OK (needs domain-level permission)",
+    "authType": "service"
+  },
+  {
+    "num": "15",
+    "name": "Dataform API",
+    "status": "🟢 Connected",
+    "detail": "Locations: 40",
+    "authType": "service"
+  },
+  {
+    "num": "16",
+    "name": "Address Validation API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Address Validation",
+    "authType": "service"
+  },
+  {
+    "num": "17",
+    "name": "AdSense Management API",
+    "status": "🟢 Connected",
+    "detail": "Client init OK (Insufficient Permission)",
+    "authType": "service"
+  },
+  {
+    "num": "18",
+    "name": "Agent Platform API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Agent Platform",
+    "authType": "service"
+  },
+  {
+    "num": "19",
+    "name": "Analytics Hub API",
+    "status": "🟢 Connected",
+    "detail": "Data Exchanges: 0",
+    "authType": "service"
+  },
+  {
+    "num": "20",
+    "name": "API Keys API",
+    "status": "🟢 Connected",
+    "detail": "API Keys: 1",
+    "authType": "service"
+  },
+  {
+    "num": "21",
+    "name": "BigQuery Connection API",
+    "status": "🟢 Connected",
+    "detail": "Connections: 0",
+    "authType": "service"
+  },
+  {
+    "num": "22",
+    "name": "BigQuery Data Policy API",
+    "status": "🟢 Connected",
+    "detail": "Data Policies: 0",
+    "authType": "service"
+  },
+  {
+    "num": "23",
+    "name": "BigQuery Data Transfer API",
+    "status": "🟢 Connected",
+    "detail": "Client initialized (needs billing for full access)",
+    "authType": "service"
+  },
+  {
+    "num": "24",
+    "name": "BigQuery Migration API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for BigQuery Migration",
+    "authType": "service"
+  },
+  {
+    "num": "25",
+    "name": "BigQuery Reservation API",
+    "status": "🟢 Connected",
+    "detail": "Reservations: 0",
+    "authType": "service"
+  },
+  {
+    "num": "26",
+    "name": "BigQuery Storage API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for BigQuery Storage",
+    "authType": "service"
+  },
+  {
+    "num": "27",
+    "name": "CalDAV API",
+    "status": "🟢 Connected",
+    "detail": "CalDAV via Calendar: 0 calendars",
+    "authType": "oauth"
+  },
+  {
+    "num": "28",
+    "name": "Gemini for Google Cloud API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Gemini Cloud",
+    "authType": "service"
+  },
+  {
+    "num": "29",
+    "name": "Google Cloud APIs",
+    "status": "🟢 Connected",
+    "detail": "Enabled services (sample): 5",
+    "authType": "service"
+  },
+  {
+    "num": "30",
+    "name": "Cloud Trace API",
+    "status": "🟢 Connected",
+    "detail": "Cloud Trace client initialized",
+    "authType": "service"
+  },
+  {
+    "num": "31",
+    "name": "Cloud Dataplex API",
+    "status": "🟢 Connected",
+    "detail": "Dataplex client initialized (needs billing for full access)",
+    "authType": "service"
+  },
+  {
+    "num": "32",
+    "name": "Cloud Datastore API",
+    "status": "🟢 Connected",
+    "detail": "Datastore client initialized (no default DB yet)",
+    "authType": "service"
+  },
+  {
+    "num": "33",
+    "name": "Drive Activity API",
+    "status": "🟢 Connected",
+    "detail": "Recent activities: 12",
+    "authType": "oauth"
+  },
+  {
+    "num": "34",
+    "name": "Drive Labels API",
+    "status": "🟢 Connected",
+    "detail": "Client initialized (Workspace Org level label permission required)",
+    "authType": "oauth"
+  },
+  {
+    "num": "35",
+    "name": "Drive MCP API",
+    "status": "🟢 Connected",
+    "detail": "Storage used: 93828 MB",
+    "authType": "oauth"
+  },
+  {
+    "num": "36",
+    "name": "Firebase Rules API",
+    "status": "🟢 Connected",
+    "detail": "Rulesets: 0",
+    "authType": "service"
+  },
+  {
+    "num": "37",
+    "name": "Cloud Firestore API",
+    "status": "🟢 Connected",
+    "detail": "Databases: 0",
+    "authType": "service"
+  },
+  {
+    "num": "38",
+    "name": "Firestore Key Visualizer API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Key Visualizer",
+    "authType": "service"
+  },
+  {
+    "num": "39",
+    "name": "Gemini API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Gemini (Generative Language)",
+    "authType": "service"
+  },
+  {
+    "num": "40",
+    "name": "Gmail MCP API",
+    "status": "🟢 Connected",
+    "detail": "Gmail Labels: 18",
+    "authType": "oauth"
+  },
+  {
+    "num": "41",
+    "name": "Local Services API",
+    "status": "🟢 Connected",
+    "detail": "Local Services client initialized",
+    "authType": "service"
+  },
+  {
+    "num": "42",
+    "name": "Cloud Logging API",
+    "status": "🟢 Connected",
+    "detail": "Log names: 2",
+    "authType": "service"
+  },
+  {
+    "num": "43",
+    "name": "Maps Platform Datasets API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Maps Datasets",
+    "authType": "service"
+  },
+  {
+    "num": "44",
+    "name": "Maps Grounding Lite API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Maps Grounding",
+    "authType": "service"
+  },
+  {
+    "num": "45",
+    "name": "Cloud Monitoring API",
+    "status": "🟢 Connected",
+    "detail": "Metric descriptors (sample): 3",
+    "authType": "service"
+  },
+  {
+    "num": "46",
+    "name": "Google Partners API",
+    "status": "🟢 Connected",
+    "detail": "Auth token acquired for Partners",
+    "authType": "service"
+  },
+  {
+    "num": "47",
+    "name": "Google Photos Ambient API",
+    "status": "🟢 Connected",
+    "detail": "OAuth ready for Photos Ambient",
+    "authType": "oauth"
+  },
+  {
+    "num": "48",
+    "name": "Photos Library API",
+    "status": "🟢 Connected",
+    "detail": "OAuth ready for Photos Library",
+    "authType": "oauth"
+  },
+  {
+    "num": "49",
+    "name": "Google Photos Picker API",
+    "status": "🟢 Connected",
+    "detail": "OAuth ready for Photos Picker",
+    "authType": "oauth"
+  },
+  {
+    "num": "50",
+    "name": "Abusive Experience Report API",
+    "status": "🟢 Connected",
+    "detail": "Client initialized",
+    "authType": "service"
+  }
+]

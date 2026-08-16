@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "royal-mcp": {
+      "command": "npx",
+      "args": [
+        "-y", "mcp-remote",
+        "https://msdigitalstore.com/wp-json/royal-mcp/v1/mcp",
+        "--header",
+        "X-Royal-MCP-API-Key:bd2e189e15577001c00125bb08c7090d"
+      ]
+    }
+  }
+}
